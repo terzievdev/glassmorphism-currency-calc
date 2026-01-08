@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Currency Calculator with Glassmorphism UI">
+    <title>Exchange Calculator</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="background-gradient"></div>
+
+    <main class="card-container">
+        <header class="card-header">
+            <h1>Exchange Calculator</h1>
+        </header>
+
+        <div class="input-group">
+            <label class="input-label" for="priceEur">
+                <span>Bill Amount</span>
+                <span class="currency-tag">EUR</span>
+            </label>
+            <input type="number" id="priceEur" class="currency-input" placeholder="0.00" inputmode="decimal" step="0.01">
+        </div>
+
+        <div class="input-group">
+            <label class="input-label" for="paidBgn">
+                <span>Paid Amount</span>
+                <span class="currency-tag">BGN</span>
+            </label>
+            <input type="number" id="paidBgn" class="currency-input" placeholder="0.00" inputmode="decimal" step="0.01">
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="result-group" id="resultBlock">
+            <div class="result-label" id="resultLabel">Change (EUR)</div>
+            <div class="result-value" id="resultOutput">0.00</div>
+        </div>
+
+        <footer class="card-footer">
+            Fixed Rate: 1.95583 BGN/EUR
+        </footer>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
